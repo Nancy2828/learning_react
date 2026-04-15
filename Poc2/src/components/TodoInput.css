@@ -1,0 +1,32 @@
+input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #4cafef;
+}
+
+button {
+  padding: 10px 15px;
+}
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.input-container button {
+  padding: 10px 16px;
+}

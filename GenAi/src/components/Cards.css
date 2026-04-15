@@ -1,0 +1,41 @@
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 20px 10px;
+  flex-wrap: wrap;
+  background-size: cover;
+  background-position: center;
+}
+
+.card {
+  width: 285px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  overflow: hidden;
+  color: #fff;
+  background-color: #fff;
+  transition: 0.3s;
+  cursor: pointer;
+  text-align: start;
+  padding: 15px;
+  border: 0.5px solid #BFBFBF;
+}
+
+.card-img {
+  object-fit: cover;
+}
+
+.card-content h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #232323;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #ddd;
+  color: #747474;
+}

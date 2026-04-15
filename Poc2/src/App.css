@@ -1,0 +1,29 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Theme styles */
+.light {
+  background-color: #f5f7fa;
+  color: #222;
+}
+
+.dark {
+  background-color: #1e1e2f;
+  color: #fff;
+}
+
+/* Container */
+.light, .dark {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Card Layout */
+.app-container {
+  max-width: 500px;
+  margin: auto;
+  background: inherit;
+}
