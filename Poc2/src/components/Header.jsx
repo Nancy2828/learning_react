@@ -6,7 +6,6 @@ function Header() {
   return (
     <>
       <h1>Todo App</h1>
-
       <button
         onClick={() =>
           setTheme(theme === "light" ? "dark" : "light")

@@ -1,0 +1,95 @@
+.details-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.details-title {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.details-text {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.back-button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.back-button:hover {
+  background-color: #1e7e34;
+}
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.tabs button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #f1f1f1;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.tabs button:hover {
+  background: #ddd;
+}
+
+.tabs .active {
+  background: #0077ff;
+  color: white;
+}
+.horizontal-scroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 16px;
+  scroll-snap-type: x mandatory;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+.forecast-block {
+  flex: 0 0 calc(33.333% - 16px);
+  scroll-snap-align: start;
+  box-sizing: border-box;
+}
+
+.horizontal-scroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 16px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+
+.horizontal-scroll::-webkit-scrollbar {
+  display: none;
+}
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 16px;
+}
+.search-nav-button {
+ padding: 10px 20px;
+  cursor: pointer;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-left: 10px;
+}

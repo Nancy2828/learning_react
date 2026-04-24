@@ -48,7 +48,7 @@ const pendingCount = useMemo(() => {
     <ThemeContext.Provider value={{ theme, setTheme }}>
       <div className={theme === "light" ? "light" : "dark"}>
         <div className="app-container">
-  <Header />
+  <Header/>
   <h3>Completed: {completedCount}</h3>
   <h3>Pending: {pendingCount}</h3>
   <TodoInput onAdd={addTodo} />
