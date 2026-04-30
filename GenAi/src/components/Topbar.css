@@ -1,0 +1,42 @@
+.topbar {
+  height: 60px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+/* Search */
+.search-input {
+  width: 554px;
+  background-color:#E8E9ECB2;
+  padding: 8px 12px;
+  border-radius: 8px;
+  /* border: 1px solid #d1d5db; */
+  outline: none;
+  border: none;
+}
+
+.search-input:focus {
+  border-color: #6366f1;
+}
+
+/* User */
+.topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar-small {
+  width: 35px;
+  height: 35px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px ;
+}

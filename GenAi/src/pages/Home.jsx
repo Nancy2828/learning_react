@@ -9,7 +9,9 @@ import four from "../img/four.png";
 import five from "../img/five.png";
 import six from "../img/six.png";
 import ai from "../img/rectangle.png";
+import { useNavigate } from "react-router-dom";
 const Home = () => {
+   const navigate = useNavigate();
   const data = [
     {
       title: "Visual Pipeline Builder",
@@ -71,7 +73,11 @@ const Home = () => {
      <div className="footer">
     <h2 className="footer-heading">Ready to Transform Your Data Workflow?</h2>
     <p className="footer-para"> Join hundreds of data teams building better pipelines</p>
-    <button className="create-account-btn">Create Account →</button></div>
+    <button className="create-account-btn">Create Account →</button>
+    <button className="create-account-btn" onClick={() => navigate("/chatbot")}>
+      ChatBot
+    </button>
+     </div>
     <div className="copyright">© 2025 DataFlow Platform. All rights reserved.</div>
     </div>
     );

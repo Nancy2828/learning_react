@@ -1,0 +1,112 @@
+.chatbot-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Right side */
+.chatbot-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #E9EDF7B2;
+}
+
+/* Center content */
+.chatbot-content {
+   flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.empty-state {
+  text-align: center;
+  margin: auto;
+}
+.empty-state p{
+    font-size: 25px;
+    margin: 0%;
+    font-weight: 400;
+}
+.icon {
+  font-size: 0px;
+  margin-bottom: 0px;
+}
+
+.upload-warning {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 2px solid #FF9500;
+  background: white;
+  font-size: 10px;
+}
+
+/* Bottom input */
+.chatbot-input {
+  padding: 15px 50px;
+}
+
+/* Wrapper makes everything inside one box */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #BFBFBF;
+  border-radius: 30px;
+  padding: 8px 12px;
+  background: #fff;
+}
+
+/* Input */
+.input-wrapper input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  padding: 8px;
+}
+
+/* Icons */
+
+/* Left icon spacing */
+.left-icon {
+  width: 20px;
+}
+
+/* Send button */
+button.send-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.chat-messages {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Common message */
+.message {
+  padding: 5px 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  border: 1px solid #BFBFBF;
+  word-wrap: break-word;
+}
+
+/* User message (right side) */
+.message.user {
+  align-self: flex-end;
+  color: black;
+  background-color: white;
+  border-radius: 20px;
+}
+
+/* Bot message (left side - later use) */
+.message.bot {
+  align-self: flex-start;
+  background: #e5e7eb;
+}
